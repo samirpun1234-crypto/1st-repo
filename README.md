@@ -1,2 +1,1 @@
-# 1st-repo
-this is my first repo
+THIS IS A READ ME THING SO READ ME FIRST.
